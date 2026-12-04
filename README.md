@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Nivash.I| **Reg. No.:** |26018043|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |04.12.2026| **Batch / Section:** |26ODJ153|
 
 ---
 
@@ -56,7 +56,11 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="1054" height="1599" alt="image" src="https://github.com/user-attachments/assets/bc0c8a6f-22fa-4030-82f9-ee52485e2a0a" />
+<img width="1600" height="1116" alt="image" src="https://github.com/user-attachments/assets/c8168fdf-b5e9-4fcc-bac3-a6d0043e0015" />
+
+
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -66,13 +70,15 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+<img width="707" height="410" alt="Screenshot 2026-12-04 155945" src="https://github.com/user-attachments/assets/e9e69a67-4b11-4285-9035-63454dcaad94" />
+
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+<img width="1041" height="473" alt="Screenshot 2026-12-04 155955" src="https://github.com/user-attachments/assets/f0584275-ef16-4958-965c-f9aedf5094a1" />
+
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -114,13 +120,15 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="584" height="289" alt="Screenshot 2026-12-04 161427" src="https://github.com/user-attachments/assets/ef1822b0-5be4-4560-a60c-c45069eff558" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+<img width="1067" height="348" alt="Screenshot 2026-12-04 161449" src="https://github.com/user-attachments/assets/ee6df9cc-955e-4f76-9636-d8821fa0eb22" />
+
 
 **Figure 5:** Load characteristics
 
